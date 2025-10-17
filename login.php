@@ -16,7 +16,7 @@ if (!isset($_POST['username']) || !isset($_POST['password'])) {
 
     if (($username === $username_valid) && ($password === $password_valid)) {
         
-        $_SESSION['login'] = [
+        $_SESSION['login'] []= [
             "username" => $username,
             "password" => $password,
             "login_at" => date("Y-m-d H:i:s")
